@@ -2,9 +2,9 @@
 
 C library for bit-level operations on byte buffers (`uint8_t[]`). Bits are numbered LSB-first within bytes:
 
-Bit 0 = LSB of byte 0 (0x01)
-Bit 7 = MSB of byte 0 (0x80)
-Bit 8 = LSB of byte 1, etc.
+- Bit 0 = LSB of byte 0.
+- Bit 7 = MSB of byte 0.
+- Bit 8 = LSB of byte 1.
 
 ## Functions
 
